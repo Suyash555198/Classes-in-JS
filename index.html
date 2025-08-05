@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Class in JavaScript</title>
+    </head>
+
+
+    <body>
+
+        <h1>Classes in JavaScript</h1>
+        <button onclick="Submit()" style="background-color: seagreen; color: aliceblue; padding: 4px;">Submit</button>
+        <button onclick="Cancel()" style="background-color: red; color: aliceblue; padding: 4px;">Cancel</button
+    </body>
+         
+        <script>
+          
+          class Railway {
+
+
+                submitForm(name, ticket) {
+
+                    this.user = name
+                    this.ticketNumber = ticket
+                    alert(this.user + "has submitted the form and the ticket number is " + this.ticketNumber)
+                }
+
+                cancelForm(name, ticket) {
+                    this.user = name
+                    this.ticketNumber = ticket
+                    alert(this.user + "has cancelled the form and the ticket number is " + this.ticketNumber)
+                }
+          }
+
+          class Flight extends Railway {
+
+             booking() {
+                alert("Flight has been booked")
+             }
+            
+            }
+
+            let suyash = new Railway
+
+            function Submit() {
+                suyash.submitForm("Suyash", 312)
+            }
+
+            let Laeiba = new Railway
+            function Cancel()  {
+                Laeiba.cancelForm("Laeiba", 861)
+            }
+
+            let Harsh = new Flight
+            Harsh.submitForm("Harsh", 692)
+            
+          
+
+        </script>
+
+      
+           
+
+
+
+
+
+
+        
+    </body>
+</html>
